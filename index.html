@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FFIO - Federación de Fútbol Internacional de Ohio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            align-items: center;
+            justify-content: flex-start;
+        }
+
+        h1 {
+            margin-top: 40px;
+            margin-bottom: 50px;
+            text-align: center;
+            color: #333;
+        }
+
+        .container {
+            display: flex;
+            width: 95%;
+            max-width: 1400px;
+            justify-content: space-between;
+        }
+
+        .column {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Botones */
+        .btn {
+            padding: 15px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Colores */
+        .amarillo { background-color: #FFD700; color: #000; }
+        .rojo { background-color: #FF4500; color: #fff; }
+        .azul { background-color: #1E90FF; color: #fff; }
+        .verde { background-color: #32CD32; color: #fff; } /* Para Bota de Oro */
+
+        /* Central (Liga Ohio) */
+        .central { align-items: center; justify-content: center; }
+    </style>
+</head>
+<body>
+    <h1>Federación de Fútbol Internacional de Ohio</h1>
+
+    <div class="container">
+        <!-- Lado izquierdo: League Cup -->
+        <div class="column">
+            <button class="btn rojo" onclick="location.href='league_cup_23_24.html'">Ohio League Cup 23/24</button>
+            <button class="btn rojo" onclick="location.href='league_cup_24_25.html'">Ohio League Cup 24/25</button>
+            <button class="btn rojo" onclick="location.href='league_cup_25_26.html'">Ohio League Cup 25/26</button>
+        </div>
+
+        <!-- Centro: Liga Ohio -->
+        <div class="column central">
+            <button class="btn amarillo" onclick="location.href='liga_22_23.html'">Liga Ohio 22/23</button>
+            <button class="btn amarillo" onclick="location.href='liga_23_24.html'">Liga Ohio 23/24</button>
+            <button class="btn amarillo" onclick="location.href='liga_24_25.html'">Liga Ohio 24/25</button>
+            <button class="btn amarillo" onclick="location.href='liga_25_26.html'">Liga Ohio 25/26</button>
+        </div>
+
+        <!-- Lado derecho: Champions League -->
+        <div class="column">
+            <button class="btn azul" onclick="location.href='champions_23_24.html'">Ohio Champions League 23/24</button>
+            <button class="btn azul" onclick="location.href='champions_24_25.html'">Ohio Champions League 24/25</button>
+            <button class="btn azul" onclick="location.href='champions_25_26.html'">Ohio Champions League 25/26</button>
+        </div>
+
+        <!-- Nueva columna derecha: Bota de Oro -->
+        <div class="column">
+            <button class="btn verde" onclick="location.href='bota_22_23.html'">Bota de Oro 22/23</button>
+            <button class="btn verde" onclick="location.href='bota_23_24.html'">Bota de Oro 23/24</button>
+            <button class="btn verde" onclick="location.href='bota_24_25.html'">Bota de Oro 24/25</button>
+            <button class="btn verde" onclick="location.href='bota_25_26.html'">Bota de Oro 25/26</button>
+        </div>
+    </div>
+</body>
+</html>

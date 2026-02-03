@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ohio League Cup 24/25</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(180deg, #6b0000, #1a0000);
+        color: #ffffff;
+    }
+
+    header {
+        background: #b30000;
+        padding: 25px;
+        text-align: center;
+        border-bottom: 4px solid #ffd700;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+    header h2 {
+        margin: 5px 0 0;
+        font-size: 18px;
+        font-weight: normal;
+        opacity: 0.9;
+    }
+
+    .container {
+        padding: 30px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .final {
+        background: #8b0000;
+        border: 2px solid #ffd700;
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .final h3 {
+        margin: 0 0 10px;
+        font-size: 22px;
+    }
+
+    .final-score {
+        font-size: 28px;
+        font-weight: bold;
+        color: #ffd700;
+    }
+
+    .section {
+        margin-bottom: 35px;
+    }
+
+    .section h3 {
+        border-left: 6px solid #ffd700;
+        padding-left: 12px;
+        margin-bottom: 15px;
+        font-size: 22px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: rgba(0,0,0,0.35);
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    th, td {
+        padding: 10px;
+        text-align: left;
+    }
+
+    th {
+        background: #b30000;
+        font-weight: bold;
+    }
+
+    tr:nth-child(even) {
+        background: rgba(255,255,255,0.05);
+    }
+
+    .motm {
+        text-align: center;
+        background: #b30000;
+        border: 2px solid #ffd700;
+        border-radius: 12px;
+        padding: 20px;
+        font-size: 22px;
+        font-weight: bold;
+        color: #ffd700;
+        margin-top: 30px;
+    }
+
+    /* BOTÓN VOLVER */
+    .back-container {
+        text-align: center;
+        margin: 45px 0 10px;
+    }
+
+    .back-button {
+        display: inline-block;
+        padding: 14px 34px;
+        background: linear-gradient(135deg, #8b0000, #c40000);
+        color: #ffffff;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 30px;
+        font-size: 16px;
+        letter-spacing: 1px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.45);
+        transition: all 0.3s ease;
+    }
+
+    .back-button:hover {
+        transform: scale(1.08);
+        background: linear-gradient(135deg, #a80000, #ff1a1a);
+    }
+
+    footer {
+        margin-top: 30px;
+        text-align: center;
+        font-size: 13px;
+        opacity: 0.8;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>OHIO LEAGUE CUP</h1>
+    <h2>Temporada 2024/25 · Federación de Fútbol Internacional de Ohio</h2>
+</header>
+
+<div class="container">
+
+    <div class="final">
+        <h3>FINAL</h3>
+        <div class="final-score">
+            Real Los Gálacticos F.C. 7 – 6 Real Churubamba F.C.
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Puntuación FFIO (Media)</h3>
+        <table>
+            <tr><th>#</th><th>Jugador</th><th>Nota</th></tr>
+            <tr><td>1</td><td>Johan</td><td>10.00 🟪</td></tr>
+            <tr><td>2</td><td>Mateo</td><td>10.00 🟪</td></tr>
+            <tr><td>3</td><td>Novak</td><td>8.80 🟦</td></tr>
+            <tr><td>4</td><td>Francis</td><td>8.30 🟦</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h3>Goles</h3>
+        <table>
+            <tr><th>#</th><th>Jugador</th><th>Goles</th></tr>
+            <tr><td>1</td><td>Johan</td><td>5</td></tr>
+            <tr><td>2</td><td>Mateo</td><td>4</td></tr>
+            <tr><td>3</td><td>Francis</td><td>2</td></tr>
+            <tr><td>4</td><td>Novak</td><td>1</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h3>Asistencias</h3>
+        <table>
+            <tr><th>#</th><th>Jugador</th><th>Asistencias</th></tr>
+            <tr><td>1</td><td>Novak</td><td>2</td></tr>
+            <tr><td>2</td><td>Francis</td><td>1</td></tr>
+            <tr><td>3</td><td>Johan</td><td>1</td></tr>
+            <tr><td>4</td><td>Mateo</td><td>1</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h3>Goles + Asistencias</h3>
+        <table>
+            <tr><th>#</th><th>Jugador</th><th>Total</th></tr>
+            <tr><td>1</td><td>Johan</td><td>6</td></tr>
+            <tr><td>2</td><td>Mateo</td><td>5</td></tr>
+            <tr><td>3</td><td>Novak</td><td>3</td></tr>
+            <tr><td>4</td><td>Francis</td><td>3</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h3>Otros Registros</h3>
+        <table>
+            <tr><th>Categoría</th><th>Dato</th></tr>
+            <tr><td>Partidos</td><td>Mateo (1), Novak (1), Johan (1), Francis (1)</td></tr>
+            <tr><td>Dobletes</td><td>Francis (1)</td></tr>
+            <tr><td>Pókers</td><td>Mateo (1)</td></tr>
+            <tr><td>Repókers</td><td>Johan (1)</td></tr>
+            <tr><td>Goles de tiro libre</td><td>Francis (1)</td></tr>
+            <tr><td>Autogoles</td><td>Francis (1)</td></tr>
+            <tr><td>Porterías a cero</td><td>R.G 0 · R.C 0</td></tr>
+        </table>
+    </div>
+
+    <div class="motm">
+        🏅 MOTM – Johan
+    </div>
+
+    <!-- BOTÓN VOLVER -->
+    <div class="back-container">
+        <a href="index.html" class="back-button">⬅ Volver al menú principal</a>
+    </div>
+
+    <footer>
+        R.G = Real Los Gálacticos F.C · R.C = Real Churubamba F.C<br>
+        © FFIO – Ohio League Cup
+    </footer>
+
+</div>
+
+</body>
+</html>
